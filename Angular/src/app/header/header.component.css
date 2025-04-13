@@ -1,0 +1,12 @@
+.header-bar {
+  background-color: rgb(68, 72, 83);
+  color: white;
+  height: 60px;
+  border-radius: 10px;
+  margin: 0;
+  padding: .5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
