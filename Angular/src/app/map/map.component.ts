@@ -38,6 +38,7 @@ export class MapComponent {
         } else {
           console.error('Country not found');
         }
+        console.log(`Clicked country: ${countryCode}`);
       });
   }
 }
