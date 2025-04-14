@@ -12,31 +12,31 @@ import {CommonModule} from "@angular/common";
   styleUrl: './map.component.css'
 })
 export class MapComponent {
-  countryInfo: any;
+  countryName = '';
+  countryCapital = '';
+  countryRegion = '';
+  countryIncome = '';
+  countryLatitude = '';
+  countryLongitude = '';
 
-  constructor(private http: HttpClient) {
-  }
+  constructor(private http: HttpClient) {}
 
   onSelectCountry(event: MouseEvent): void {
     const target = event.target as SVGPathElement;
-    const countryCode: string = target.id.toUpperCase();
+    const countryCode = target.id.toUpperCase();
 
     this.http.get(`https://api.worldbank.org/v2/country/${countryCode}?format=json`)
       .subscribe((res: any) => {
         const country = res[1]?.[0];
         if (country) {
-          this.countryInfo = {
-            Name: country.name,
-            Capital: country.capitalCity,
-            Region: country.region?.value,
-            Income: country.incomeLevel?.value,
-            Latitude: country.latitude,
-            Longitude: country.longitude
-          };
-          console.log('Country info:', this.countryInfo);
+          this.countryName = country.name;
+          this.countryCapital = country.capitalCity;
+          this.countryRegion = country.region?.value;
+          this.countryIncome = country.incomeLevel?.value;
+          this.countryLatitude = country.latitude;
+          this.countryLongitude = country.longitude;
         } else {
-          this.countryInfo = null;
-          console.error('Invalid response from API for', countryCode);
+          console.error('Country not found');
         }
       });
   }
