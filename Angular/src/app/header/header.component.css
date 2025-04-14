@@ -1,5 +1,5 @@
 .header-bar {
-  background-color: rgb(68, 72, 83);
+  background-color: darkolivegreen;
   color: white;
   height: 60px;
   border-radius: 10px;
@@ -8,5 +8,5 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: flex-start;
+  align-items: center;
 }

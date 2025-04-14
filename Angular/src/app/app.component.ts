@@ -1,5 +1,4 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
 import {HeaderComponent} from "./header/header.component";
 import {MapComponent} from "./map/map.component";
 
@@ -11,6 +10,6 @@ import {MapComponent} from "./map/map.component";
   styleUrl: './app.component.css'
 })
 export class AppComponent {
-  title = 'hello-world';
+  title = 'World Map D280';
 
 }

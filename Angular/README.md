@@ -7,6 +7,8 @@ OS: win32 x64
 
 Angular: 17.3.12
 
+This is a map of the world from an SVG format so that each country is highlighted upon a mouse event. It is an interactive Angular component and connected to an API service to provide the country information.
+
 # HelloWorld
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.2.3.
